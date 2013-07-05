@@ -23,11 +23,11 @@ The Basics:
 1. [[API]]
 1. [[Controllers]]
 1. Views:
-	1. [[Overview]]
+	1. [[View Overview]]
 	1. [[Haxe Templates]]
-	1. [[Erazor]]
-	1. [[Detox]]
-	1. [[Templo]]
+	1. [[Erazor Templates]]
+	1. [[Detox Templates]]
+	1. [[Templo Templates]]
 1. [[EasyAuth]]
 
 More Detail:
