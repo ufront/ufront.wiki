@@ -24,7 +24,7 @@ The Basics:
 1. [[Controllers]]
 1. Views:
 	1. [[Overview]]
-	1. [[Template]]
+	1. [[Haxe Templates]]
 	1. [[Erazor]]
 	1. [[Detox]]
 	1. [[Templo]]
