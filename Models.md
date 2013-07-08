@@ -1,4 +1,6 @@
-**PAGE STATUS**: this page has not been documented yet.  Please get in touch if you wish to know more about this topic.
+**PAGE STATUS**: this page has very basic documentation.  I have tried to include enough technical 
+knowledge so that you can get started.  A more user-friendly tutorial will be written at some point.
+If there is anything you wish to understand but don't, please get in touch. -jason
 
 * A model can be anything.  This page covers ORM / database mapping.
 * Based on Haxe Records <http://haxe.org/manual/spod>
