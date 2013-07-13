@@ -72,7 +72,7 @@ The easiest way to try your solution is to use Haxe's quick and easy webserver, 
 Using the command line terminal, navigate to the **bin** directory where the **index.n** is created.
 Start HaxeServer in that directory by just writing _haxeserver_ in the terminal. You should see the message "Starting Neko Server on localhost:2000" written out. In the following example we assume that the **bin** folder is located inside **D:\TestUfront\**:
 ```
-D:\TestUfront\bin > haxeserver
+D:\testproject\bin > haxeserver
 Starting Neko Server on localhost:2000
 ```
 Now you should be able to surf to your newly created web index page using the browser url `http://localhost:2000/index.n`!
