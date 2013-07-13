@@ -1,10 +1,11 @@
 # Quick start - manual setup
 
 ### 1. Install ufront-mvc from haxelib
-Start by installing ufront and its dependencies using Haxlib. This will give all the libraries that you will need:
+Start by installing ufront and its dependencies using Haxlib. In the command line, write the following:
 `
 haxelib install ufront
 `
+This should download the ufront libraries as well as other libraries needed.
 
 ### 2. Create a new Neko project with a Main.hx
 Create a new neko project - either manually creating a Main.hx using your favourite codeeditor, or using a IDE like FlashDevelop. The Main.hx should be placed in a **src** folder, and you should also prepare a **bin** folder for your compiled output.
