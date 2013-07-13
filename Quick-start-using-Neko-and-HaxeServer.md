@@ -1,4 +1,4 @@
-# Quick start - manual setup using Neko and HaxeServer
+# Quick start - manual setup
 
 ### 1. Install ufront-mvc from haxelib
 Start by installing ufront and its dependencies using Haxlib. In the command line, write the following:
