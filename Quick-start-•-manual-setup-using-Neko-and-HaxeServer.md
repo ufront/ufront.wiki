@@ -51,7 +51,7 @@ class HomeController extends Controller
 ### 4a. Compile the project using FlashDevelop
 If you're using FlashDevelop, you should change the _Project>Output>General>output file_ to **bin\index.n**. You should now be able to build the example using **F8**, and it should produce the file **bin/index.n**.
 
-### 4b. Manual comiling using build.hxml
+### 4b. Manual compiling using build.hxml
 If you are compiling manually, you should create a **build.hxml** file in your project root (one level above the **src** and **bin** folders. The build.hxml should look like this:
 ```
 -cp src 
