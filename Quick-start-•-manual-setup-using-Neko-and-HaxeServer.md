@@ -35,7 +35,7 @@ class Main
 ### 3. Creating a Home controller
 Add a new **controller** directory to your **src** folder, and create the following **HomeController.hx** in that one:
 ```
-//controller.HomeController.hx
+//src/controller.HomeController.hx
 package controller;
 import ufront.web.mvc.Controller;
 
