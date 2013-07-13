@@ -76,6 +76,7 @@ D:\testproject\bin > haxeserver
 Starting Neko Server on localhost:2000
 ```
 Now you should be able to surf to your newly created web index page using the browser url `http://localhost:2000/index.n`!
+You should see the message "Hello world!" written on the browser page, and in the browser console (for example FireBug) you should see the traced message `HomeController.index(8): Hello console`.
 
 ### 6. Build and run the testpage from FlashDevelop 
 You could configure the FlashDevelop project to automatically run the solution in the browser after compiling.
