@@ -48,7 +48,7 @@ class HomeController extends Controller
     }
 }
 ```
-## Erazor template basics
+## Erazor template naming conventions
 The ViewResult is intelligent enough to search for a view template corresponding to our current controller and actionmethod combination. By default it will look for it in a folder called **view** located in the application root directory (probably **/bin**). In the example above, this means that it will search for a template called **/bin/view/home/index.html**. So let's go ahead and create that file. Here's a simplistic version:
 ```
 <!-- /bin/view/home/index.html -->
@@ -57,7 +57,10 @@ The ViewResult is intelligent enough to search for a view template corresponding
 ```
 After compiling, for example to a /bin/index.n neko file, you can run the neko web server to try it out. Open a command terminal in the /bin directory, write the following ``` \bin> nekotools server -rewrite ``` and surf to **http://localhost:2000**. Now you should see the index.html above written out in your browser, but with the variable fiedls @name and @age replaced from the data submitted in the HomeController index() method.
 
-We can also use a master template with sub templates for creating a realistically complex page. Let's add **@{wrap("/layout");}** to our template, like this:
+If we were to create a view template file for an action method called **bar()** in a controller named **FooController**, this would cause the view engine to look for a template file called **/bin/view/foo/bar.html**.
+
+## Master templates
+We can also use a master template with sub templates for creating a more complex page. Let's add **@{wrap("/layout");}** to our template, like this:
 ```
 <!-- /bin/view/home/index.html -->
 @{wrap("/layout");}
