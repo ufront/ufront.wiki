@@ -1,1 +1,96 @@
-**PAGE STATUS**: this page has not been documented yet.  Please get in touch if you wish to know more about this topic.
+## Setting up ErazorViewEngine
+
+Using Erazor views in Ufront requires setting up the ErazorViewEngine. Here's a simple Main class where we do just that, and also prepare some routes so that will take care of any home/index request:
+
+import neko.Lib;
+import thx.util.Imports;
+import ufront.web.AppConfiguration;
+import ufront.web.mvc.MvcApplication;
+import ufront.web.routing.RouteCollection;
+import ufront.web.mvc.ViewEngines;
+import ufront.web.mvc.view.ErazorViewEngine;
+```
+// src/Main.hx
+class Main 
+{
+    static function main() 
+    {
+	ViewEngines.engines.add(new ErazorViewEngine());
+		
+        Imports.pack("controller", false);
+        var config = new AppConfiguration("controller");
+        
+        var routes = new RouteCollection();
+        routes.addRoute("/", { controller : "home", action : "index" } );
+        routes.addRoute("/home", { controller : "home", action : "index" } );
+        routes.addRoute("/home/index", { controller : "home", action : "index" } );
+        
+        var application = new MvcApplication(config, routes);
+        application.execute();
+    }
+}
+```
+## Returning a ViewResult from the controller
+In the HomeController, we can now return a ViewResult in our action methods. In the example below, we also pass a data object to the view:
+```
+// src/controller/HomeController.hx
+package controller;
+import ufront.web.mvc.Controller;
+import ufront.web.mvc.ViewResult;
+
+class HomeController extends Controller
+{
+    public function index() 
+    {
+	return new ViewResult( { name: "Bob", age: 21 } );
+    }
+}
+```
+## Erazor template basics
+The ViewResult is intelligent enough to search for a view template corresponding to our current controller and actionmethod combination. By default it will look for it in a folder called **view** located in the application root directory (probably **/bin**). In the example above, this means that it will search for a template called **/bin/view/home/index.html**. So let's go ahead and create that file. Here's a simplistic version:
+```
+<!-- /bin/view/home/index.html -->
+<h1>Name: @name</h1>
+<p>Age: @age</p>
+```
+After compiling, for example to a /bin/index.n neko file, you can run the neko web server to try it out. Open a command terminal in the /bin directory, write the following ``` \bin> nekotools server -rewrite ``` and surf to **http://localhost:2000**. Now you should see the index.html above written out in your browser, but with the variable fiedls @name and @age replaced from the data submitted in the HomeController index() method.
+
+We can also use a master template with sub templates for creating a realistically complex page. Let's add **@{wrap("/layout");}** to our template, like this:
+```
+<!-- /bin/view/home/index.html -->
+@{wrap("/layout");}
+<h1>Name: @name</h1>
+<p>Age: @age</p>
+```
+This will cause the erazor view engine to look for a layout file called **/bin/view/layout.html**, so let's create that one:
+```
+<!-- /bin/view/layout.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title></title>
+</head>
+<body>
+	<p>Before content</p>
+	@layoutContent
+	<p>After content</p>
+</body>
+</html>
+``` 
+Here, the content page (our data populated /bin/view/home/index.html file) will replace the **@layoutContent** variable in the layout file. As a result, the written out browser page source code will look like this:
+``` 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title></title>
+</head>
+<body>
+	<p>Before</p>
+		<h1>Name: Bob</h1>
+		<p>Age: 21</p>
+	<p>After</p>
+</body>
+</html>
+``` 
