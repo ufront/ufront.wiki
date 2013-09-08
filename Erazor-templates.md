@@ -78,7 +78,7 @@ This will cause the erazor view engine to look for a layout file called **/bin/v
 </body>
 </html>
 ``` 
-Here, the content page (our data populated /bin/view/home/index.html file) will replace the **@layoutContent** variable in the layout file. As a result, the written out browser page source code will look like this:
+Here, the content page (our data populated **/bin/view/home/index.html** file) will replace the **@layoutContent** variable in the layout file. As a result, the written out browser page source code will look like this:
 ``` 
 <!DOCTYPE html>
 <html lang="en">
