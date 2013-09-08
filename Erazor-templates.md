@@ -2,6 +2,9 @@
 
 Using Erazor views in Ufront requires setting up the ErazorViewEngine. Here's a simple Main class where we do just that, and also prepare some routes so that will take care of any home/index request:
 
+```
+// src/Main.hx
+
 import neko.Lib;
 import thx.util.Imports;
 import ufront.web.AppConfiguration;
@@ -9,8 +12,7 @@ import ufront.web.mvc.MvcApplication;
 import ufront.web.routing.RouteCollection;
 import ufront.web.mvc.ViewEngines;
 import ufront.web.mvc.view.ErazorViewEngine;
-```
-// src/Main.hx
+
 class Main 
 {
     static function main() 
