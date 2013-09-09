@@ -57,12 +57,12 @@ In the example above, the controller name is **Home**Controller and the action m
 <h1>Name: @name</h1>
 <p>Age: @age</p>
 ```
-After compiling, for example to a /bin/index.n neko file, you can run the neko web server to try it out. Open a command terminal in the /bin directory, write the following ``` \bin> nekotools server -rewrite ``` and surf to **http://localhost:2000**. Now you should see the index.html above written out in your browser, but with the variable fiedls @name and @age replaced from the data submitted in the HomeController index() method.
+After compiling, for example to a **/bin/index.n** neko file, you can run the neko web server to try it out. Open a command terminal in the /bin directory, write the following ``` \bin> nekotools server -rewrite ``` and browse to **http://localhost:2000**. Now you should see the index.html above written out in your browser, but with the variable fiedls **@name** and **@age** replaced from the data submitted in the HomeController index() method.
 
 If we were to create a view template file for an action method called **bar()** in a controller named **Foo**Controller, this would cause the view engine to look for a template file called **/bin/view/foo/bar.html**.
 
 ## Layout templates
-We can also use a master template with sub templates for creating a more complex page. Let's add **@{wrap("/layout");}** to our template, like this:
+We can also use a layout template for the overall design of the site, with the controller methods rendered as included parts. This is done by adding something like **@{wrap("/layout");}** to the controller method template, like this:
 ```
 <!-- /bin/view/home/index.html -->
 @{wrap("/layout");}
@@ -85,7 +85,7 @@ This will cause the erazor view engine to look for a layout file called **/bin/v
 </body>
 </html>
 ``` 
-Here, the content page (our data populated **/bin/view/home/index.html** file) will replace the **@layoutContent** variable in the layout file. As a result, the written out browser page source code will look like this:
+Here, the content page (our **/bin/view/home/index.html** file populated with dynamic data) will be rendered in place of the **@layoutContent** variable in the layout file. As a result, the complete written out browser page source code will look like this:
 ``` 
 <!DOCTYPE html>
 <html lang="en">
