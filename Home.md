@@ -5,7 +5,7 @@ This is very much a **work in progress**.  I've created links for all the tutori
 
 * Creating a [Github Issue][1] telling us to hurry up and document it
 * Contact us on the [Haxe Mailing List][2]
-* Grab Jason on Twitter [@jayoneil][3]
+* Grab Jason on Twitter [@jasonaoneil][3]
 
 [1]: https://github.com/ufront/ufront/issues?labels=Documentation&page=1&state=open
 [2]: http://groups.google.com/group/haxelang?hl=en
