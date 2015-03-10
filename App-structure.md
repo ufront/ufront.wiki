@@ -41,7 +41,7 @@
   	doContact() return "Page for /contact/";
   	doContact(id:Int) return "Page for /page/$id/";
 
-  See the [Dispatch tutorial](http://haxe.org/manual/dispatch) or my [blog post](http://jasononeil.com.au/2013/05/29/creating-complex-url-routing-schemes-with-haxe-web-dispatch/) for some help creating complex URL routing schemes.
+  See the [Dispatch tutorial](http://haxe.org/manual/dispatch) or my [blog post](http://jasono.co/2013/05/29/creating-complex-url-routing-schemes-with-haxe-web-dispatch/) for some help creating complex URL routing schemes.
   
   Include in your controllers:
 
