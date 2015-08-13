@@ -26,7 +26,7 @@ This means you have the chance to make regular incremental improvements, and als
 2. If you or someone in your team is only qualified to work on say, the display & styling, they can just touch the "View", not the other sections.
 3. Writing your code this way makes it easier to create automatic tests (unit testing) so that you'll be notified if (or more realistically, when) you accidentally break something.
 
-Now, MVC isn't the only thing out there, and other design patterns have their own advantages. But MVC has proved itself for many types of projects, and is used in Rails, Django, MVC.net and many other web frameworks.  Even if you don't end up learning ufront, it will be worth it to you to learn MVC - because at some point in your web developer career, you'all end up using it.
+Now, MVC isn't the only thing out there, and other design patterns have their own advantages. But MVC has proved itself for many types of projects, and is used in Rails, Django, MVC.net and many other web frameworks.  Even if you don't end up learning ufront, it will be worth it to you to learn the MVC concepts - because at some point in your web development career, you're going to end up using it.
 
 ## Model
 

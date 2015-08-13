@@ -1,7 +1,7 @@
 Ufront wiki
 ===========
 
-This is very much a **work in progress**.  I've created links for all the tutorials that are planned, even if they are not implemented yet.  If you want help with anything and are not sure, please get in contact by: 
+This is very much a **work in progress**.  I've created links for all the tutorials that are planned, even if they are not implemented yet.  If you want help with anything and are not sure, please get in contact by:
 
 * Creating a [Github Issue][1] telling us to hurry up and document it
 * Contact us on the [Haxe Mailing List][2]
@@ -23,16 +23,17 @@ The Basics:
 1. [[API]]
 1. [[Controllers]]
 1. Views:
+
 	1. [[View Overview]]
 	1. [[Haxe Templates]]
 	1. [[Erazor Templates]]
 	1. [[Detox Templates]]
 	1. [[Templo Templates]]
+
 1. [[EasyAuth]]
 
 More Detail:
 
-1. [[Flavours]]: UfrontApplication, LightWeighApplication, RemotingApplication, MVCApplication
 1. [[Client Side]]
 1. [[Models (Advanced)]]
 1. [[Migrations]]
